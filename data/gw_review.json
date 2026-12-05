@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:46:56.684793+00:00",
+  "generated_at": "2026-12-05T11:53:15.713582+00:00",
   "entry_id": 4455838,
   "gameweek": 13,
   "finished": true,
@@ -894,6 +894,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 27
+    },
+    {
+      "event": 14,
+      "points": 0,
+      "total_points": 706,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 4022841,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 37,
+      "value": 1026,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ]
 }
