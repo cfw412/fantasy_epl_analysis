@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:55:20.828628+00:00",
+  "generated_at": "2026-12-19T11:59:04.431619+00:00",
   "entry_id": 4455838,
   "gameweek": 15,
   "finished": true,
@@ -27,6 +27,11 @@
       "name": "wildcard",
       "time": "2026-09-12T02:16:51.882995Z",
       "event": 4
+    },
+    {
+      "name": "3xc",
+      "time": "2026-12-19T03:10:06.041497Z",
+      "event": 16
     }
   ],
   "captain": "Haaland",
@@ -942,6 +947,21 @@
       "event_transfers": 2,
       "event_transfers_cost": 0,
       "points_on_bench": 21
+    },
+    {
+      "event": 16,
+      "points": 0,
+      "total_points": 797,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 4735317,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 11,
+      "value": 1030,
+      "event_transfers": 1,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ]
 }
