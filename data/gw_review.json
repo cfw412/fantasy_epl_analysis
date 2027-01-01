@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:37:47.024252+00:00",
+  "generated_at": "2027-01-01T23:34:03.114500+00:00",
   "entry_id": 4455838,
   "gameweek": 18,
   "finished": true,
@@ -37,6 +37,11 @@
       "name": "bboost",
       "time": "2026-12-29T13:50:46.567677Z",
       "event": 18
+    },
+    {
+      "name": "freehit",
+      "time": "2027-01-01T05:04:04.115491Z",
+      "event": 19
     }
   ],
   "captain": "Haaland",
@@ -986,6 +991,21 @@
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 0
+    },
+    {
+      "event": 19,
+      "points": 12,
+      "total_points": 1051,
+      "rank": 2054702,
+      "rank_sort": 2404575,
+      "overall_rank": 2566123,
+      "percentile_rank": 20,
+      "overall_rank_percentage": "22",
+      "bank": 3,
+      "value": 1036,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 4
     }
   ]
 }
